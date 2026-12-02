@@ -1,0 +1,12 @@
+faker-pet-names code is licensed under the MIT License.
+
+The pet-name data derives from the City of Seattle's Seattle Pet Licenses
+open-data dataset (jguv-t9rb), retrieved 2026-12-02. The publisher designates
+that dataset PUBLIC_DOMAIN. No exclusive rights are claimed over source data.
+https://data.seattle.gov/City-Administration/Seattle-Pet-Licenses/jguv-t9rb
+https://data.seattle.gov/api/views/jguv-t9rb.json
+
+Only name/species frequency aggregates were fetched. License numbers, ZIP
+codes and owner identities were not collected. The data were normalized,
+deduplicated and screened before distribution; see data/provenance.json
+and docs/data-policy.md. Neither Seattle nor Faker endorses this package.

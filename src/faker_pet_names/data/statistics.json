@@ -1,0 +1,21 @@
+{
+  "input_sha256": "a59fae62c29bb91ae961e9fd38bc325c457284c6233b6e551a9b2eff2f3acd54",
+  "names_sha256": "de08b349b953625daef8760206999486f060508783bbdb3486318f402a4d634b",
+  "source_groups": 14433,
+  "source_observations": 38379,
+  "retained_names": {
+    "dog": 8189,
+    "cat": 6019
+  },
+  "retained_observations": 38286,
+  "excluded": {
+    "invalid_observations": 5,
+    "screened_groups": 43,
+    "screened_observations": 88
+  },
+  "screening": {
+    "library": "better-profanity",
+    "version": "0.7.0",
+    "language": "English"
+  }
+}

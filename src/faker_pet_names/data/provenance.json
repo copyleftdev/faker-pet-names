@@ -1,0 +1,18 @@
+{
+  "source": "City of Seattle, Seattle Pet Licenses",
+  "dataset_id": "jguv-t9rb",
+  "license": "PUBLIC_DOMAIN",
+  "retrieved_on": "2026-12-02",
+  "source_updated_epoch": 1791329718,
+  "metadata_url": "https://data.seattle.gov/api/views/jguv-t9rb.json",
+  "dataset_url": "https://data.seattle.gov/City-Administration/Seattle-Pet-Licenses/jguv-t9rb",
+  "aggregate_url": "https://data.seattle.gov/resource/jguv-t9rb.json?%24select=species%2Canimal_s_name%2Ccount%28%2A%29+as+frequency&%24where=species+in+%28%27Dog%27%2C%27Cat%27%29+AND+animal_s_name+IS+NOT+NULL&%24group=species%2Canimal_s_name&%24order=species%2Canimal_s_name&%24limit=50000",
+  "fields_retained": [
+    "species",
+    "animal_s_name",
+    "frequency"
+  ],
+  "query_group_limit": 50000,
+  "returned_groups": 14433,
+  "processing": "NFC normalization, case-insensitive consolidation, English screening; see docs/data-policy.md"
+}

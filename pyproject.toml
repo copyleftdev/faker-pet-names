@@ -1,0 +1,49 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "faker-pet-names"
+version = "0.1.0"
+description = "Seeded dog and cat names for Faker from a screened public-domain Seattle dataset"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE", "NOTICE"]
+authors = [{name = "copyleftdev"}]
+dependencies = ["Faker==40.63.0"]
+keywords = ["faker", "pet", "dog", "cat", "test-data"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Developers",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Topic :: Software Development :: Testing",
+]
+
+[project.urls]
+Homepage = "https://github.com/copyleftdev/faker-pet-names"
+Repository = "https://github.com/copyleftdev/faker-pet-names"
+Issues = "https://github.com/copyleftdev/faker-pet-names/issues"
+
+[project.optional-dependencies]
+dev = ["pytest==9.2.0", "coverage==7.13.0", "black==26.10.1", "better-profanity==0.7.0", "build==1.6.1", "twine==7.0.0"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+faker_pet_names = ["data/*.json"]
+
+[tool.black]
+line-length = 120
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.coverage.run]
+branch = true
+source = ["faker_pet_names"]
+
+[tool.coverage.report]
+fail_under = 100
